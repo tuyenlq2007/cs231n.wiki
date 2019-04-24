@@ -2,7 +2,6 @@
 
 `https://gitlab.com/me-learnz/CS231n/blob/master/assignment1/cs231n/classifiers/softmax.py`
 
-
 `https://www.jdoodle.com/python-programming-online`
 
 
@@ -12,33 +11,10 @@
 
 `assignment1`
 
-`cd assignment1`
-
-`sudo pip install virtualenv      # This may already be installed`
-
-`virtualenv .env                  # Create a virtual environment`
-
-`source .env/bin/activate         # Activate the virtual environment`
-
-`pip install -r requirements.txt  # Install dependencies`
-
-`pip install jupyter`
-
-`jupyter notebook`
-
-`# Work on the assignment for a while ...`
-
-`deactivate                       # Exit the virtual environment`
-
 `https://www.jdoodle.com/python-programming-online`
 
 
 `assignment2`
-
-`cd assignment2`
-
-`jupyter notebook`
-
 
 `Theory`
 
